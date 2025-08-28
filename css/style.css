@@ -1,0 +1,164 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:Helvetica;
+    background-color: white;
+}
+#main-container{
+    display: flex;
+    flex-direction: row;
+    margin-top: 185px;
+}
+#banner-container, #form-container{
+    flex: 1 1 0;
+    width: 50%;
+}
+#banner-container {
+    text-align: right;
+}
+#banner-container img{
+    margin-right: -141px;
+    width: 522px;
+    height: 450px;
+}
+#form-container{
+    text-align: center;
+    margin-left: 180px;
+}
+#form-box{
+    background-color: white;
+    width: 350px;
+    margin-top: 30px;
+}
+#form-box #logo-insta{
+    width: 175px;
+    height: 51px;
+    margin: 30px auto 12px;
+    background-color: white;
+}
+#login-form{
+   margin-top: 20px;
+}
+#login-form input{
+  display: block;
+  font-size: 12px;
+  padding: 12px 9px;
+  background-color: white;
+    width: 270px;
+    margin: 5px auto;
+}
+#login-form input[type="submit"]{
+    background-color: #808DFB;
+    color: white;
+    margin-top: 15px;
+    height: 32px;
+    font-size: 13px;
+    padding: 0;
+    font-weight: 700;
+    border-radius: 8px;
+}
+.separador{
+    position: relative;
+}
+.separador .linha{
+    border-top: 1px solid #dbdbdb;
+    margin: 25px auto 35px auto;
+}
+.separador span{
+    position: absolute;
+    text-transform: uppercase;
+    color: #8b8b8b;
+    top: -6px;
+    width: 50px;
+    left: 50%;
+    margin-left: -25px;
+    font-size: 14px;
+    font-weight: 600;
+}#facebook-login{
+   margin-bottom: 25px;
+}
+#facebook-login a{
+   text-decoration: none;
+    color: #0095F6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#facebook-login img{
+    width: 20px;
+    height: 20px;
+    margin-right: 8px;
+    border-radius: 50%;
+}
+#facebook-login span{
+    font-weight: 700;
+    font-size: 13px;
+    margin-top: 1px;
+}
+#esqueci-senha{
+    margin-bottom: 20px;
+    font-size: 12px;
+}
+#esqueci-senha a{
+    text-decoration: none;
+    color: #000000;
+}
+#register-container{
+    background-color: white;
+    width: 350px;
+    margin-top: 10px;
+    padding: 25px;
+}
+#baixar-app{
+    text-align: center;
+    width: 350px;
+} 
+#baixar-app img{
+    width: 136px;
+    height: 40px;
+}
+#baixar-app p{
+    margin: 20px;
+    font-size: 13px;
+}
+#baixar-app a{
+    text-decoration: none;
+}
+footer{
+    text-align: center;
+    width: 1000px;
+    margin: 50px auto;
+}
+footer nav{
+    display: inline-block;
+}
+footer #footer-links{
+    list-style: none;
+}
+footer #footer-links li{
+    display: inline-block;
+    text-transform: uppercase;
+    margin-right: 10px;
+}
+footer #footer-links a{
+    text-decoration: none;
+    color: #8e8e8e;
+    font-size: 12px;
+}
+#copyright{
+    font-size: 12px;
+    text-transform: uppercase;
+    color: #8e8e8e;    
+}
+@media screen and (max-width: 945px){
+    #banner-container{
+        display: none;
+    }
+    #baixar-app{
+       display: none;
+    }
+    
+    }
+
+}
